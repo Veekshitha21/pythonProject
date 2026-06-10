@@ -1,0 +1,8 @@
+venv/
+.venv/
+winenv/
+AUTO_REPLY_BOT/venv/
+JARVIS_Project/venv/
+JARVIS_Project/winenv/
+__pycache__/
+*.pyc
